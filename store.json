@@ -1,0 +1,1051 @@
+{
+    "purchases": [
+        {
+            "date": "30/07/2024",
+            "totalValue": 260.07,
+            "discount": 2.8,
+            "number": 0,
+            "serie": 0,
+            "superMarket": "Box Atacadista",
+            "paidMethod": "Debit Card",
+            "items": [
+                {
+                    "name": "Iog Batavo 1.150kg",
+                    "valuePaid": 16.19,
+                    "unitPrice": 16.19,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Cenoura Kg",
+                    "valuePaid": 1.25,
+                    "unitPrice": 1.98,
+                    "typeUnity": "KG",
+                    "qtde": 0.63
+                },
+                {
+                    "name": "Abob Menina Kg",
+                    "valuePaid": 3.9,
+                    "unitPrice": 7.79,
+                    "typeUnity": "KG",
+                    "qtde": 0.5
+                },
+                {
+                    "name": "Gran Vitao 250g Zero",
+                    "valuePaid": 14.39,
+                    "unitPrice": 14.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Brocolis Chanan 180g",
+                    "valuePaid": 6.98,
+                    "unitPrice": 6.98,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Tomate Saladete Kg",
+                    "valuePaid": 1.7,
+                    "unitPrice": 3.99,
+                    "typeUnity": "KG",
+                    "qtde": 0.425
+                },
+                {
+                    "name": "Q Muss Belos Kg Peda",
+                    "valuePaid": 17.66,
+                    "unitPrice": 34.9,
+                    "typeUnity": "KG",
+                    "qtde": 0.506
+                },
+                {
+                    "name": "Banana Maca Kg",
+                    "valuePaid": 6.09,
+                    "unitPrice": 11.95,
+                    "typeUnity": "KG",
+                    "qtde": 0.51
+                },
+                {
+                    "name": "File Peito Seara 1k",
+                    "valuePaid": 21.69,
+                    "unitPrice": 21.69,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Abac",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Pes",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Pes",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Pes",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Mar",
+                    "valuePaid": 1.39,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Bisc Marilan 350g Ma",
+                    "valuePaid": 6.09,
+                    "unitPrice": 6.09,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.49,
+                    "unitPrice": 3.49,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.49,
+                    "unitPrice": 3.49,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ref Magro 8g Ze Mor",
+                    "valuePaid": 20.85,
+                    "unitPrice": 1.39,
+                    "typeUnity": "UN",
+                    "qtde": 15
+                },
+                {
+                    "name": "Saco Li Objetiva 60",
+                    "valuePaid": 10.69,
+                    "unitPrice": 10.69,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Bisc Cl Soc 144g Ori",
+                    "valuePaid": 4.98,
+                    "unitPrice": 4.98,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Leite Lider 1l Semi",
+                    "valuePaid": 6.19,
+                    "unitPrice": 6.19,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Leite Lider 1l Semi",
+                    "valuePaid": 6.19,
+                    "unitPrice": 6.19,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Cr Leite Piracanjuba",
+                    "valuePaid": 3.29,
+                    "unitPrice": 3.29,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Leite c Piracanj 395",
+                    "valuePaid": 6.29,
+                    "unitPrice": 6.29,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Mac Galo 500g Esp 9",
+                    "valuePaid": 4.69,
+                    "unitPrice": 4.69,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Coador Cafe Coabem",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "File Sa Bif Fran 2kg",
+                    "valuePaid": 38.9,
+                    "unitPrice": 38.9,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Beterraba Kg",
+                    "valuePaid": 2.16,
+                    "unitPrice": 3.89,
+                    "typeUnity": "KG",
+                    "qtde": 0.555
+                },
+                {
+                    "name": "Pao Seven b 450g Lei",
+                    "valuePaid": 7.89,
+                    "unitPrice": 7.89,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Cha Matte Leao 250g",
+                    "valuePaid": 7.99,
+                    "unitPrice": 7.99,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Ovos Sao Jo 30un Bco",
+                    "valuePaid": 13.98,
+                    "unitPrice": 13.98,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                }
+            ]
+        },
+        {
+            "date": "23/07/2024",
+            "totalValue": 49.25,
+            "discount": 0,
+            "number": 0,
+            "serie": 0,
+            "superMarket": "Molinis Supermercado",
+            "paidMethod": "Debit Card",
+            "items": [
+                {
+                    "name": "Brocolis Chines",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1
+                },
+                {
+                    "name": "Coxao Mole",
+                    "valuePaid": 44.26,
+                    "unitPrice": 38.9,
+                    "typeUnity": "KG",
+                    "qtde": 1.138
+                }
+            ]
+        },
+        {
+            "date": "07/08/2024",
+            "totalValue": 332.2,
+            "discount": 1.8,
+            "number": 0,
+            "serie": 0,
+            "superMarket": "Box Atacadista",
+            "paidMethod": "Debit Card",
+            "items": [
+                {
+                    "name": "Pao Seven b 450g Lei",
+                    "valuePaid": 7.89,
+                    "unitPrice": 7.89,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Pao Seven b 450g Lei",
+                    "valuePaid": 7.89,
+                    "unitPrice": 7.89,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Pao Frances Kg",
+                    "valuePaid": 3.22,
+                    "unitPrice": 12.49,
+                    "typeUnity": "KG",
+                    "qtde": 0.258
+                },
+                {
+                    "name": "Mist b Apti 400 Choc",
+                    "valuePaid": 5.19,
+                    "unitPrice": 5.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Ach 3 Corac 370g Cho",
+                    "valuePaid": 7.99,
+                    "unitPrice": 7.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Aveia f Nestle 450g",
+                    "valuePaid": 13.59,
+                    "unitPrice": 13.59,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Bisc Isabela 350g Ma",
+                    "valuePaid": 4.49,
+                    "unitPrice": 4.49,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Choc",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Mani",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Arcor 25g y Choc",
+                    "valuePaid": 1.09,
+                    "unitPrice": 1.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Gelat Oetker 20g Mor",
+                    "valuePaid": 1.79,
+                    "unitPrice": 1.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Gelat Oetker 20g Mor",
+                    "valuePaid": 1.79,
+                    "unitPrice": 1.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Gelat Oetker 20g Uva",
+                    "valuePaid": 1.79,
+                    "unitPrice": 1.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Gelat Oetker 20g Uva",
+                    "valuePaid": 1.79,
+                    "unitPrice": 1.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite c Piracanj 395",
+                    "valuePaid": 5.49,
+                    "unitPrice": 5.49,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Mari 110g p Peru",
+                    "valuePaid": 4.69,
+                    "unitPrice": 4.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Iog Frimesa 1l Coco",
+                    "valuePaid": 8.93,
+                    "unitPrice": 8.93,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cast Pa Kg Sem Cas",
+                    "valuePaid": 13.22,
+                    "unitPrice": 104.9,
+                    "typeUnity": "KG",
+                    "qtde": 0.126
+                },
+                {
+                    "name": "Cast Pa Kg Sem Cas",
+                    "valuePaid": 13.01,
+                    "unitPrice": 104.9,
+                    "typeUnity": "KG",
+                    "qtde": 0.124
+                },
+                {
+                    "name": "Brocolis Chanan 180g",
+                    "valuePaid": 7.45,
+                    "unitPrice": 7.45,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Arroz Prato Fino 2kg",
+                    "valuePaid": 17.69,
+                    "unitPrice": 17.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Feijao Procopense 1k",
+                    "valuePaid": 8.99,
+                    "unitPrice": 8.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Most Zaeli 400g",
+                    "valuePaid": 9.4,
+                    "unitPrice": 9.4,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Req Tirol 400g Trad",
+                    "valuePaid": 12.98,
+                    "unitPrice": 12.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Beterraba Kg",
+                    "valuePaid": 1.98,
+                    "unitPrice": 3.95,
+                    "typeUnity": "KG",
+                    "qtde": 0.5
+                },
+                {
+                    "name": "Cenoura Kg",
+                    "valuePaid": 1.43,
+                    "unitPrice": 2.95,
+                    "typeUnity": "KG",
+                    "qtde": 0.485
+                },
+                {
+                    "name": "Coxao Mole Kg",
+                    "valuePaid": 40.58,
+                    "unitPrice": 34.8,
+                    "typeUnity": "KG",
+                    "qtde": 1.166
+                },
+                {
+                    "name": "Leite Lider 1l Semi",
+                    "valuePaid": 3.99,
+                    "unitPrice": 3.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite Lider 1l Semi",
+                    "valuePaid": 3.99,
+                    "unitPrice": 3.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Pao Qu Du Gab 3kg",
+                    "valuePaid": 46.99,
+                    "unitPrice": 46.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Toalha Personal 100u",
+                    "valuePaid": 14.29,
+                    "unitPrice": 14.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Ap Barb Ve 3un",
+                    "valuePaid": 40.59,
+                    "unitPrice": 40.59,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                }
+            ]
+        },
+        {
+            "date": "14/08/2024",
+            "totalValue": 42.16,
+            "discount": 8.62,
+            "number": 83400,
+            "serie": 206,
+            "superMarket": "Molinis Supermercado Ltda",
+            "paidMethod": "Cart\u00e3o de D\u00e9bito 2",
+            "items": [
+                {
+                    "name": "Musculo Bov Kg",
+                    "valuePaid": 42.16,
+                    "unitPrice": 29.99,
+                    "typeUnity": "KG",
+                    "qtde": 1.406
+                }
+            ]
+        },
+        {
+            "date": "14/08/2024",
+            "totalValue": 33.09,
+            "discount": 1.59,
+            "number": 137791,
+            "serie": 117,
+            "superMarket": "Sanches e Vecchiate Ltda",
+            "paidMethod": "Cart\u00e3o de D\u00e9bito 2",
+            "items": [
+                {
+                    "name": "Batata Extra Kg",
+                    "valuePaid": 6.78,
+                    "unitPrice": 7.25,
+                    "typeUnity": "UN",
+                    "qtde": 0.935
+                },
+                {
+                    "name": "Cebola Kg",
+                    "valuePaid": 2.92,
+                    "unitPrice": 4.79,
+                    "typeUnity": "UN",
+                    "qtde": 0.61
+                },
+                {
+                    "name": "Musculo Traseiro Kg",
+                    "valuePaid": 23.39,
+                    "unitPrice": 22.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.018
+                }
+            ]
+        },
+        {
+            "date": "18/08/2024",
+            "totalValue": 184.9,
+            "discount": 0.8,
+            "number": 78646,
+            "serie": 109,
+            "superMarket": "Sanches e Vecchiate Ltda",
+            "paidMethod": "Cart\u00e3o de D\u00e9bito 2",
+            "items": [
+                {
+                    "name": "Leite Tirol 1l Se De",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite Tirol 1l Se De",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite Tirol 1l Se De",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite Tirol 1l Se De",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Pao Wickbold 500g In",
+                    "valuePaid": 9.99,
+                    "unitPrice": 9.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Salame Sadia 36g Lim",
+                    "valuePaid": 4.39,
+                    "unitPrice": 4.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Bisc Cl Soc 144g Ori",
+                    "valuePaid": 5.29,
+                    "unitPrice": 5.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Tor Mari 110g Orig",
+                    "valuePaid": 4.69,
+                    "unitPrice": 4.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Pao Seven b 450g Lei",
+                    "valuePaid": 7.89,
+                    "unitPrice": 7.89,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Papr Alcoba 30g Doce",
+                    "valuePaid": 2.29,
+                    "unitPrice": 2.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Chim Alcoba 30g",
+                    "valuePaid": 3.19,
+                    "unitPrice": 3.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Temp Alcoba 30g Fran",
+                    "valuePaid": 2.79,
+                    "unitPrice": 2.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Salg Torcida 60g Chu",
+                    "valuePaid": 2.19,
+                    "unitPrice": 2.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Salg Torcida 60g Chu",
+                    "valuePaid": 2.19,
+                    "unitPrice": 2.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Salg Torcida 60g Cos",
+                    "valuePaid": 2.19,
+                    "unitPrice": 2.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Bisc Marilan 350g Ma",
+                    "valuePaid": 5.99,
+                    "unitPrice": 5.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Salg Torcida 60g Cos",
+                    "valuePaid": 2.19,
+                    "unitPrice": 2.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Bala Dori 100g Lua c",
+                    "valuePaid": 3.49,
+                    "unitPrice": 3.49,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mist b Sol 400g Choc",
+                    "valuePaid": 6.19,
+                    "unitPrice": 6.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mist b Apti 400g 4 l",
+                    "valuePaid": 5.19,
+                    "unitPrice": 5.19,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite c Moca 395g",
+                    "valuePaid": 5.69,
+                    "unitPrice": 5.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite c Moca 395g",
+                    "valuePaid": 5.69,
+                    "unitPrice": 5.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite c Moca 395g",
+                    "valuePaid": 5.69,
+                    "unitPrice": 5.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Arroz Prato Fino 2kg",
+                    "valuePaid": 17.69,
+                    "unitPrice": 17.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cr Ric Tirolez 200g",
+                    "valuePaid": 6.43,
+                    "unitPrice": 6.43,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Algodao Mili 50un Di",
+                    "valuePaid": 6.79,
+                    "unitPrice": 6.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Algodao Apolo 50g",
+                    "valuePaid": 4.69,
+                    "unitPrice": 4.69,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Det Ype 500ml Clear",
+                    "valuePaid": 2.59,
+                    "unitPrice": 2.59,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Det Ype 500ml Clear",
+                    "valuePaid": 2.59,
+                    "unitPrice": 2.59,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Saco Li Sert Lixo 10",
+                    "valuePaid": 4.39,
+                    "unitPrice": 4.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Sab Farnese 85g Flor",
+                    "valuePaid": 2.49,
+                    "unitPrice": 2.49,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Sab Protex 85g Me Sp",
+                    "valuePaid": 3.79,
+                    "unitPrice": 3.79,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Elixir Beauty 40ml b",
+                    "valuePaid": 22.09,
+                    "unitPrice": 22.09,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Removed Pepilon 95ml",
+                    "valuePaid": 4.99,
+                    "unitPrice": 4.99,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                }
+            ]
+        },
+        {
+            "date": "30/08/2024",
+            "totalValue": 1.78,
+            "discount": 11.53,
+            "number": 113614,
+            "serie": 103,
+            "superMarket": "Sanches e Vecchiate Ltda",
+            "paidMethod": "Cart\u00e3o de D\u00e9bito 2",
+            "items": [
+                {
+                    "name": "Marg Qualy 500g c Sa",
+                    "valuePaid": 7.15,
+                    "unitPrice": 7.15,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cebola Kg",
+                    "valuePaid": 2.03,
+                    "unitPrice": 4.95,
+                    "typeUnity": "UN",
+                    "qtde": 0.41
+                },
+                {
+                    "name": "Ag Crystal 500ml c g",
+                    "valuePaid": 2.35,
+                    "unitPrice": 2.35,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                }
+            ]
+        },
+        {
+            "date": "29/08/2024",
+            "totalValue": 127.74,
+            "discount": 0.8,
+            "number": 144400,
+            "serie": 102,
+            "superMarket": "Sanches e Vecchiate Ltda",
+            "paidMethod": "Cart\u00e3o de D\u00e9bito 2",
+            "items": [
+                {
+                    "name": "File Sa Bif Fran 2kg",
+                    "valuePaid": 36.98,
+                    "unitPrice": 36.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.29,
+                    "unitPrice": 3.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.29,
+                    "unitPrice": 3.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "File Sa Bif Fran 2kg",
+                    "valuePaid": 36.98,
+                    "unitPrice": 36.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Bat Pratic Leve 500g",
+                    "valuePaid": 19.98,
+                    "unitPrice": 19.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.29,
+                    "unitPrice": 3.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Leite c Moca 395g",
+                    "valuePaid": 5.98,
+                    "unitPrice": 5.98,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Mol Pomarola 300g Sa",
+                    "valuePaid": 3.29,
+                    "unitPrice": 3.29,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Ref Tang 18g Limao",
+                    "valuePaid": 0.95,
+                    "unitPrice": 0.95,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Ref Tang 18g Maracuj",
+                    "valuePaid": 0.95,
+                    "unitPrice": 0.95,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cr l Tirol 200g",
+                    "valuePaid": 3.39,
+                    "unitPrice": 3.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cr l Tirol 200g",
+                    "valuePaid": 3.39,
+                    "unitPrice": 3.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cr l Tirol 200g",
+                    "valuePaid": 3.39,
+                    "unitPrice": 3.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                },
+                {
+                    "name": "Cr l Tirol 200g",
+                    "valuePaid": 3.39,
+                    "unitPrice": 3.39,
+                    "typeUnity": "UN",
+                    "qtde": 1.0
+                }
+            ]
+        }
+    ]
+}
